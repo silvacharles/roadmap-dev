@@ -1,0 +1,409 @@
+# ===================================================================
+# Roadmap Dev - Comprehensive .gitignore
+# Covers: Flutter, Python, JS/TS, React/Next.js, Go, Docker, SQL, etc.
+# ===================================================================
+
+# -------------------------------------------------------------------
+# OS & Editor Files
+# -------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vimrc
+.vim/
+
+# -------------------------------------------------------------------
+# Flutter / Dart
+# -------------------------------------------------------------------
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.log
+doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.log
+doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.log
+doc/api/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/GeneratedPluginRegistrant.*
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner/GeneratedPluginRegistrant.*
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/gradle.properties
+android/gradlew
+android/gradlew.bat
+android/*.iml
+android/key.properties
+linux/flutter/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.*
+macos/Flutter/Flutter.podspec
+macos/Pods/
+macos/Runner.xcworkspace/
+macos/Runner.xcodeproj/project.xcworkspace/
+macos/Runner.xcodeproj/xcuserdata/
+macos/Runner/GeneratedPluginRegistrant.*
+windows/flutter/ephemeral/
+web/build/
+
+# -------------------------------------------------------------------
+# Python
+# -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.ipynb
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pip/
+.pipenv/
+poetry.lock
+pipenv.lock
+requirements.txt
+pdm.lock
+pdm.toml
+.pyre/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyright_cache/
+*.log
+local_settings.py
+*.ini
+*.cfg
+.env
+.env.*
+!.env.example
+!.env.sample
+mlruns/
+wandb/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.tflite
+
+# -------------------------------------------------------------------
+# Node.js / JavaScript / TypeScript
+# -------------------------------------------------------------------
+node_modules/
+dist/
+build/
+*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.eslintcache
+.stylelintcache
+.tsbuildinfo
+.next/
+.out/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.cache/
+.parcel-cache/
+.turbo/
+.vercel
+.netlify
+firebase-debug.log
+firebase-debug.*.log
+*.map
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.log
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+bun.lockb
+bun.lock
+
+# -------------------------------------------------------------------
+# React / Next.js / React Native
+# -------------------------------------------------------------------
+.next/
+out/
+build/
+dist/
+.expo/
+.expo-shared/
+android/app/build/
+android/build/
+android/local.properties
+android/gradle.properties
+android/gradlew
+android/gradlew.bat
+android/*.iml
+android/key.properties
+ios/Pods/
+ios/build/
+ios/*.xcworkspace
+ios/*.xcodeproj
+ios/*.xcuserstate
+ios/*.xccheckout
+ios/*.xcscheme
+*.mobileprovision
+*.pem
+*.cer
+*.p12
+*.keystore
+*.jks
+
+# -------------------------------------------------------------------
+# Go
+# -------------------------------------------------------------------
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.pprof
+go.work
+vendor/
+*.mod
+*.sum
+go.sum
+go.work.sum
+
+# -------------------------------------------------------------------
+# Docker / Kubernetes
+# -------------------------------------------------------------------
+docker-compose.override.yml
+docker-compose.override.yaml
+*.kubeconfig
+kubeconfig
+.kube/
+helm/
+charts/
+*.tgz
+*.tar.gz
+Dockerfile.local
+Dockerfile.override
+.docker/
+docker-compose.ci.yml
+docker-compose.ci.yaml
+.dockerignore
+
+# -------------------------------------------------------------------
+# Database / SQL
+# -------------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql
+*.bak
+*.backup
+postgres-data/
+mysql-data/
+mongo-data/
+redis-data/
+*.mdf
+*.ldf
+*.ndf
+
+# -------------------------------------------------------------------
+# IDE Specific
+# -------------------------------------------------------------------
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Vim/Neovim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# -------------------------------------------------------------------
+# Testing / Coverage / Benchmarks
+# -------------------------------------------------------------------
+coverage/
+.nyc_output/
+*.lcov
+*.gcov
+benchmark/
+benchmarks/
+
+# -------------------------------------------------------------------
+# Logs / Temp / Cache
+# -------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+*.cache
+
+# -------------------------------------------------------------------
+# Secrets / Keys / Certificates (NEVER COMMIT)
+# -------------------------------------------------------------------
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cert
+*.gpg
+*.asc
+*.pgp
+.secrets/
+secrets/
+credentials/
+*.credential
+*.secret
+*.token
+*.api-key
+*.access-key
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ppk
+
+# -------------------------------------------------------------------
+# Misc
+# -------------------------------------------------------------------
+*.orig
+*.rej
+*.patch
+*.diff
+.migration_lock
+.migration_lock_*
+*.swp
+*.swo
+*.swn
+*.swm
+*.swl
+tags
+GTAGS
+GRTAGS
+GPATH
+*.pyc
+*.pyo
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.iso
+*.dmg
+*.app
+*.exe
+*.msi
+*.deb
+*.rpm
+*.apk
+*.ipa
