@@ -41,6 +41,14 @@ O objetivo é acompanhar minha evolução técnica, consolidar conhecimentos e c
 - Desenvolver projetos práticos.
 - Acompanhar minha evolução como programador.
 
+## 🏷️ Badges Utilizados
+
+Este repositório utiliza badges personalizados criados com [Shields.io](https://shields.io) e ícones do [Simple Icons](https://simpleicons.org).
+
+📖 **Guia completo:** [`badges.md`](badges.md) — Como criar, personalizar e usar badges no seu README.
+
+---
+
 ## 👨‍💻 Autor
 **Charles Silva**  
 
