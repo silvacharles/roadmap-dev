@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:projeto_expenses/models/transaction.dart';
 
 main() => runApp(const ExpensesApp());
 
@@ -7,12 +8,25 @@ class ExpensesApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: MyHomePage());
+    return MaterialApp(home: MyHomePage());
   }
 }
 
 class MyHomePage extends StatelessWidget {
-  const MyHomePage({Key? key}) : super(key: key);
+  final _transactions = [
+    Transaction(
+      id: 't1',
+      title: 'Switch 24 portas',
+      value: 249.99,
+      date: DateTime.now(),
+    ),
+    Transaction(
+      id: 't2',
+      title: 'Mikrotik 750GL',
+      value: 1249.99,
+      date: DateTime.now(),
+    ),
+  ];
 
   @override
   Widget build(BuildContext context) {
